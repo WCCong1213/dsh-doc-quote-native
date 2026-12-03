@@ -1,0 +1,3 @@
+- insert:
+    - id: doc-quote-native
+      name: '@local/dsh-doc-quote-native'
