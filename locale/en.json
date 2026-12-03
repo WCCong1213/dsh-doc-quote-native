@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Native doc-preview quote",
+    "description": "Select text in the sidebar document preview and click Quote. It uses DSH's native folded quote node: a short chip in the composer, no spread-out body, and the full text reaches the model on send."
+  },
+  "quote.add": "Quote",
+  "quote.hint": "Insert the selected text as a folded quote into the composer"
+}
