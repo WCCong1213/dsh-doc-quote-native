@@ -1,0 +1,23 @@
+{
+  "name": "@local/dsh-doc-quote-native",
+  "version": "0.1.0",
+  "description": "在右侧栏文档预览里选中文字，用 DSH 原生折叠引用节点插入输入框（短标识、不铺全文、发送带全文）。",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-locale"]
+    }
+  }
+}
